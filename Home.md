@@ -1,5 +1,4 @@
-<!DOCTYPE> 
-<html>
+ <html>
 <body>
 <h1>
 Hi! My name is Yan Sidoryk! :)
